@@ -1,0 +1,18 @@
+{
+  "name": "slugify",
+  "version": "0.1.4",
+  "tools": [
+    "slugify"
+  ],
+  "flavor": "tool-provider",
+  "wit_baseline": "wild:tool-provider@0.4.0",
+  "artifact": {
+    "digest": "sha256:8a899e0a0255edfb32cf9d31b3a9db692ca0a12856512eba995f07a0c6e68090",
+    "built_in": {
+      "rustc": "rustc 1.99.1 (58cf8f9c3 2026-10-13)",
+      "target": "wasm32-wasip2",
+      "toolchain_reference": "1.99.1-3bdd4cc2d360-nt0.9.143-rustfmt.clippy",
+      "toolchain_digest": "9ace63b0bf5a6d94b76731c50a73b25063b920f6062912793adee4a155c90ff9"
+    }
+  }
+}
