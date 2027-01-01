@@ -1,0 +1,18 @@
+{
+  "name": "extract-domain",
+  "version": "0.1.5",
+  "tools": [
+    "extract_domain"
+  ],
+  "flavor": "tool-provider",
+  "wit_baseline": "wild:tool-provider@0.4.0",
+  "artifact": {
+    "digest": "sha256:f73a576de0f77072aab64e08472b157a181130eadf467a34bac5468e58b82b33",
+    "built_in": {
+      "rustc": "rustc 1.99.1 (58cf8f9c3 2026-10-13)",
+      "target": "wasm32-wasip2",
+      "toolchain_reference": "1.99.1-3bdd4cc2d360-nt0.9.143-rustfmt.clippy",
+      "toolchain_digest": "9ace63b0bf5a6d94b76731c50a73b25063b920f6062912793adee4a155c90ff9"
+    }
+  }
+}
